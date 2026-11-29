@@ -1,6 +1,5 @@
 @echo off
-chcp 65001 >nul
-title Cai dat & Cap nhat tu dong - Lich Am Viet Nam Extension
+title Cai dat - Cap nhat tu dong - Lich Am Viet Nam Extension
 set "SCRIPT_DIR=%~dp0"
 set "SELF_BAT=%~f0"
 set "TMP_PS=%TEMP%\licham_updater_%RANDOM%%RANDOM%.ps1"
@@ -10,7 +9,7 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-powershell -NoProfile -ExecutionPolicy Bypass -File "%TMP_PS%" -ScriptDir "%SCRIPT_DIR%"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%TMP_PS%"
 set "RC=%ERRORLEVEL%"
 del /f /q "%TMP_PS%" >nul 2>&1
 echo.
@@ -20,7 +19,7 @@ if not "%RC%"=="0" (
 pause
 exit /b %RC%
 #__PS_START__
-param([string]$ScriptDir = "")
+$ScriptDir = [string]$env:SCRIPT_DIR
 
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -63,7 +62,7 @@ foreach ($root in $browserRoots) {
             if (-not $p) { continue }
             $p = $p.TrimEnd('\')
             $n = [string]$e.manifest.name
-            if ((Test-Path $p) -and ($n -match 'Lịch Âm|Lich Am|Vietnamese Lunar' -or (Test-Path (Join-Path $p 'lunar.js')))) {
+            if ((Test-Path $p) -and (Test-Path (Join-Path $p 'lunar.js')) -and (Test-Path (Join-Path $p 'manifest.json'))) {
               $already = $false
               foreach ($t in $targets) { if ($t -ieq $p) { $already = $true; break } }
               if (-not $already) { [void]$targets.Add($p) }
