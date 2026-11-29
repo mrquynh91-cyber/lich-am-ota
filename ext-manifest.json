@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.40",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d5187aaa8bd94ed4c022c19f3c73054192d4c31b/ext-bundle.zip",
-    "notes":  "Dich 100% toan app sang Tieng Anh (Tu dien 850+ muc + AI dich dong + Cache vinh vien)",
-    "sizeKB":  498.4,
-    "updatedAt":  1795948533827,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@dec777ebea78cb43ad994acfcec4ecab41b57bcd/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "d5187aaa8bd94ed4c022c19f3c73054192d4c31b"
+    "version":  "3.6.41",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@901604df6e19d4b48907d8de27363ca2aaf4163b/ext-bundle.zip",
+    "notes":  "Auto-reload Extension on F5 / switch back to Chrome (no chrome://extensions needed!) (v3.6.41)",
+    "sizeKB":  499,
+    "updatedAt":  1795949488977,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@61129fa4cab159922b6ea732822c3813da2f7f63/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "901604df6e19d4b48907d8de27363ca2aaf4163b"
 }
