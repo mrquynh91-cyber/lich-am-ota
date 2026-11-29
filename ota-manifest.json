@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.38",
-    "apkVersionCode":  424,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.38",
+    "version":  "3.6.39",
+    "apkVersionCode":  425,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.39",
     "apkUrl":  "",
-    "notes":  "Hoan thien bo tu cap nhat 1 cham (da kiem thu chay thanh cong 100%)",
+    "notes":  "Tich hop bo cai dat GUI Windows (.exe 18KB) ngay nut Tu tai \u0026 Cai dat",
     "sizeKB":  443.5,
-    "updatedAt":  1795947663338
+    "updatedAt":  1795948160834
 }
