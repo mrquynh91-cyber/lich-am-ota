@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.35",
-    "apkVersionCode":  421,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.35",
+    "version":  "3.6.36",
+    "apkVersionCode":  422,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.36",
     "apkUrl":  "",
-    "notes":  "Dich not Gemini thinking \u0026 bo loc nhac nho Con han / Het han (v3.6.35)",
-    "sizeKB":  441.8,
-    "updatedAt":  1795941396641
+    "notes":  "Bo tu cai dat / cap nhat 1 cham (tu do thu muc Extension \u0026 tu giai nen)",
+    "sizeKB":  441.9,
+    "updatedAt":  1795941739148
 }
