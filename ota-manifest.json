@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.32",
-    "apkVersionCode":  418,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.32",
+    "version":  "3.6.33",
+    "apkVersionCode":  419,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.33",
     "apkUrl":  "",
-    "notes":  "Hoan thien song ngu Viet-Anh 100% moi muc Cai dat, Kham pha, AI \u0026 Doi song",
+    "notes":  "Cap nhat Extension tuc thi khong cache (GitHub API + CDN pinned SHA)",
     "sizeKB":  440.9,
-    "updatedAt":  1795937733925
+    "updatedAt":  1795938376628
 }
