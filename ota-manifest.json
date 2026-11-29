@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.28",
-    "apkVersionCode":  414,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.28",
+    "version":  "3.6.29",
+    "apkVersionCode":  415,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.29",
     "apkUrl":  "",
     "notes":  "Cập nhật tính năng mới \u0026 sửa lỗi tối ưu.",
-    "sizeKB":  420.2,
-    "updatedAt":  1795920434339
+    "sizeKB":  431.8,
+    "updatedAt":  1795933342445
 }
