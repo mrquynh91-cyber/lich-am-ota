@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.37",
-    "apkVersionCode":  423,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.37",
+    "version":  "3.6.38",
+    "apkVersionCode":  424,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.38",
     "apkUrl":  "",
-    "notes":  "Dich day du Tim kiem nhanh (Ctrl+K), phan trang, tieu de Hom nay \u0026 chan trang",
+    "notes":  "Sua loi cu phap cmd.exe trong CaiDat-CapNhat-LichAmVN.bat (chay muot 100%)",
     "sizeKB":  443.5,
-    "updatedAt":  1795947279864
+    "updatedAt":  1795947533268
 }
