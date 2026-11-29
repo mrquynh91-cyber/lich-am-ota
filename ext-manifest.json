@@ -1,8 +1,8 @@
 {
-    "version":  "3.6.34",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d0f9c1bb1f7f007eebc3c28c880bafc67e2160de/ext-bundle.zip",
-    "notes":  "Dich day du trang thai Android AlarmClock \u0026 cap nhat Extension tuc thi khong cache",
-    "sizeKB":  481.3,
-    "updatedAt":  1795939230489,
-    "commitSha":  "d0f9c1bb1f7f007eebc3c28c880bafc67e2160de"
+    "version":  "3.6.35",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@62a3b4074c3307837a9e3346fad85b395b69c2c1/ext-bundle.zip",
+    "notes":  "Dich not Gemini thinking \u0026 bo loc nhac nho Con han / Het han (v3.6.35)",
+    "sizeKB":  481.6,
+    "updatedAt":  1795941397680,
+    "commitSha":  "62a3b4074c3307837a9e3346fad85b395b69c2c1"
 }
