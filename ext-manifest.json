@@ -1,9 +1,9 @@
 {
     "version":  "3.6.38",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@a56ba6cee53e00552b34f231ad7791594cbd451e/ext-bundle.zip",
-    "notes":  "Sua loi cu phap cmd.exe trong CaiDat-CapNhat-LichAmVN.bat (chay muot 100%)",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@1db3363304abb441a9bd67624b927593db5a3c18/ext-bundle.zip",
+    "notes":  "Hoan thien bo tu cap nhat 1 cham (da kiem thu chay thanh cong 100%)",
     "sizeKB":  485.1,
-    "updatedAt":  1795947534210,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b02e00f689cac001fb88cd301dad0c5b0c152937/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "a56ba6cee53e00552b34f231ad7791594cbd451e"
+    "updatedAt":  1795947664269,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@28f8dfa4bfc31f8c341095e0fd1300ec0745680f/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "1db3363304abb441a9bd67624b927593db5a3c18"
 }
