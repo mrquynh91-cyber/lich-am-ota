@@ -1,8 +1,9 @@
 {
-    "version":  "3.6.35",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@62a3b4074c3307837a9e3346fad85b395b69c2c1/ext-bundle.zip",
-    "notes":  "Dich not Gemini thinking \u0026 bo loc nhac nho Con han / Het han (v3.6.35)",
-    "sizeKB":  481.6,
-    "updatedAt":  1795941397680,
-    "commitSha":  "62a3b4074c3307837a9e3346fad85b395b69c2c1"
+    "version":  "3.6.36",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5a15ab85ebfe65c62abbd65b4e24db3ae0ed0a31/ext-bundle.zip",
+    "notes":  "Bo tu cai dat / cap nhat 1 cham (tu do thu muc Extension \u0026 tu giai nen)",
+    "sizeKB":  483.1,
+    "updatedAt":  1795941740214,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5cc3a468943447662a120c47a43e67f98e08b8fa/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "5a15ab85ebfe65c62abbd65b4e24db3ae0ed0a31"
 }
