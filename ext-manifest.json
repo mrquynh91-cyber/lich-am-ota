@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.31",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@main/ext-bundle.zip?v=3.6.31",
-    "notes":  "Them thong bao cap nhat tu xa \u0026 CapNhatNhanh.bat cho Chrome Extension",
-    "sizeKB":  471.8,
-    "updatedAt":  1795937130996
+    "version":  "3.6.32",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@main/ext-bundle.zip?v=3.6.32",
+    "notes":  "Hoan thien song ngu Viet-Anh 100% moi muc Cai dat, Kham pha, AI \u0026 Doi song",
+    "sizeKB":  480.3,
+    "updatedAt":  1795937734902
 }
