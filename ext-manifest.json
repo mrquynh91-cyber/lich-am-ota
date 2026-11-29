@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.36",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5a15ab85ebfe65c62abbd65b4e24db3ae0ed0a31/ext-bundle.zip",
-    "notes":  "Bo tu cai dat / cap nhat 1 cham (tu do thu muc Extension \u0026 tu giai nen)",
-    "sizeKB":  483.1,
-    "updatedAt":  1795941740214,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5cc3a468943447662a120c47a43e67f98e08b8fa/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "5a15ab85ebfe65c62abbd65b4e24db3ae0ed0a31"
+    "version":  "3.6.37",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@54c2ed4c3c50682e1619a15d50e321ad22d5b672/ext-bundle.zip",
+    "notes":  "Dich day du Tim kiem nhanh (Ctrl+K), phan trang, tieu de Hom nay \u0026 chan trang",
+    "sizeKB":  484.8,
+    "updatedAt":  1795947280972,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@60dccdfda3318897a87434774de60ba0759f0722/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "54c2ed4c3c50682e1619a15d50e321ad22d5b672"
 }
