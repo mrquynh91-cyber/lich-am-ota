@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.34",
-    "apkVersionCode":  420,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.34",
+    "version":  "3.6.35",
+    "apkVersionCode":  421,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.35",
     "apkUrl":  "",
-    "notes":  "Dich day du trang thai Android AlarmClock \u0026 cap nhat Extension tuc thi khong cache",
-    "sizeKB":  441.5,
-    "updatedAt":  1795939229436
+    "notes":  "Dich not Gemini thinking \u0026 bo loc nhac nho Con han / Het han (v3.6.35)",
+    "sizeKB":  441.8,
+    "updatedAt":  1795941396641
 }
