@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.31",
-    "apkVersionCode":  417,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.31",
+    "version":  "3.6.32",
+    "apkVersionCode":  418,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.32",
     "apkUrl":  "",
-    "notes":  "Them thong bao cap nhat tu xa \u0026 CapNhatNhanh.bat cho Chrome Extension",
-    "sizeKB":  432.4,
-    "updatedAt":  1795937130001
+    "notes":  "Hoan thien song ngu Viet-Anh 100% moi muc Cai dat, Kham pha, AI \u0026 Doi song",
+    "sizeKB":  440.9,
+    "updatedAt":  1795937733925
 }
