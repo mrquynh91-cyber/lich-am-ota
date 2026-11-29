@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.38",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@1db3363304abb441a9bd67624b927593db5a3c18/ext-bundle.zip",
-    "notes":  "Hoan thien bo tu cap nhat 1 cham (da kiem thu chay thanh cong 100%)",
-    "sizeKB":  485.1,
-    "updatedAt":  1795947664269,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@28f8dfa4bfc31f8c341095e0fd1300ec0745680f/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "1db3363304abb441a9bd67624b927593db5a3c18"
+    "version":  "3.6.39",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@4d320cdee95d6ede6f8ea3ee2301851677ff56cf/ext-bundle.zip",
+    "notes":  "Tich hop bo cai dat GUI Windows (.exe 18KB) ngay nut Tu tai \u0026 Cai dat",
+    "sizeKB":  493.6,
+    "updatedAt":  1795948162007,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6beaa211c732b704d02613d92ee66472075e152f/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "4d320cdee95d6ede6f8ea3ee2301851677ff56cf"
 }
