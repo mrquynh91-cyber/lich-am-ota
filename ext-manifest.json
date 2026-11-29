@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.39",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@4d320cdee95d6ede6f8ea3ee2301851677ff56cf/ext-bundle.zip",
-    "notes":  "Tich hop bo cai dat GUI Windows (.exe 18KB) ngay nut Tu tai \u0026 Cai dat",
-    "sizeKB":  493.6,
-    "updatedAt":  1795948162007,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6beaa211c732b704d02613d92ee66472075e152f/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "4d320cdee95d6ede6f8ea3ee2301851677ff56cf"
+    "version":  "3.6.40",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d5187aaa8bd94ed4c022c19f3c73054192d4c31b/ext-bundle.zip",
+    "notes":  "Dich 100% toan app sang Tieng Anh (Tu dien 850+ muc + AI dich dong + Cache vinh vien)",
+    "sizeKB":  498.4,
+    "updatedAt":  1795948533827,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@dec777ebea78cb43ad994acfcec4ecab41b57bcd/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "d5187aaa8bd94ed4c022c19f3c73054192d4c31b"
 }
