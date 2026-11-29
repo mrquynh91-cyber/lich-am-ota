@@ -1,7 +1,7 @@
 {
     "version":  "3.6.31",
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ext-bundle.zip?v=3.6.31",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@main/ext-bundle.zip?v=3.6.31",
     "notes":  "Them thong bao cap nhat tu xa \u0026 CapNhatNhanh.bat cho Chrome Extension",
-    "sizeKB":  471.7,
-    "updatedAt":  1795936747107
+    "sizeKB":  471.8,
+    "updatedAt":  1795937130996
 }
