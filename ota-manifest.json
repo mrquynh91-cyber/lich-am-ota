@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.40",
-    "apkVersionCode":  426,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.40",
+    "version":  "3.6.41",
+    "apkVersionCode":  427,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.41",
     "apkUrl":  "",
-    "notes":  "Dich 100% toan app sang Tieng Anh (Tu dien 850+ muc + AI dich dong + Cache vinh vien)",
+    "notes":  "Auto-reload Extension on F5 / switch back to Chrome (no chrome://extensions needed!) (v3.6.41)",
     "sizeKB":  448.3,
-    "updatedAt":  1795948532735
+    "updatedAt":  1795949487520
 }
