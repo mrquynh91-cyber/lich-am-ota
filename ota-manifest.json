@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.36",
-    "apkVersionCode":  422,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.36",
+    "version":  "3.6.37",
+    "apkVersionCode":  423,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.37",
     "apkUrl":  "",
-    "notes":  "Bo tu cai dat / cap nhat 1 cham (tu do thu muc Extension \u0026 tu giai nen)",
-    "sizeKB":  441.9,
-    "updatedAt":  1795941739148
+    "notes":  "Dich day du Tim kiem nhanh (Ctrl+K), phan trang, tieu de Hom nay \u0026 chan trang",
+    "sizeKB":  443.5,
+    "updatedAt":  1795947279864
 }
