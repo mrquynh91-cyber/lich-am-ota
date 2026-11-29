@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.30",
-    "apkVersionCode":  416,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.30",
+    "version":  "3.6.31",
+    "apkVersionCode":  417,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.31",
     "apkUrl":  "",
-    "notes":  "Cập nhật tính năng mới \u0026 sửa lỗi tối ưu.",
-    "sizeKB":  432.3,
-    "updatedAt":  1795933527984
+    "notes":  "Them thong bao cap nhat tu xa \u0026 CapNhatNhanh.bat cho Chrome Extension",
+    "sizeKB":  432.4,
+    "updatedAt":  1795936745928
 }
