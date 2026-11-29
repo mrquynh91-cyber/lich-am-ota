@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.39",
-    "apkVersionCode":  425,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.39",
+    "version":  "3.6.40",
+    "apkVersionCode":  426,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.40",
     "apkUrl":  "",
-    "notes":  "Tich hop bo cai dat GUI Windows (.exe 18KB) ngay nut Tu tai \u0026 Cai dat",
-    "sizeKB":  443.5,
-    "updatedAt":  1795948160834
+    "notes":  "Dich 100% toan app sang Tieng Anh (Tu dien 850+ muc + AI dich dong + Cache vinh vien)",
+    "sizeKB":  448.3,
+    "updatedAt":  1795948532735
 }
