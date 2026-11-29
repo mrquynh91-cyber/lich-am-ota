@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.37",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@54c2ed4c3c50682e1619a15d50e321ad22d5b672/ext-bundle.zip",
-    "notes":  "Dich day du Tim kiem nhanh (Ctrl+K), phan trang, tieu de Hom nay \u0026 chan trang",
-    "sizeKB":  484.8,
-    "updatedAt":  1795947280972,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@60dccdfda3318897a87434774de60ba0759f0722/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "54c2ed4c3c50682e1619a15d50e321ad22d5b672"
+    "version":  "3.6.38",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@a56ba6cee53e00552b34f231ad7791594cbd451e/ext-bundle.zip",
+    "notes":  "Sua loi cu phap cmd.exe trong CaiDat-CapNhat-LichAmVN.bat (chay muot 100%)",
+    "sizeKB":  485.1,
+    "updatedAt":  1795947534210,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b02e00f689cac001fb88cd301dad0c5b0c152937/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "a56ba6cee53e00552b34f231ad7791594cbd451e"
 }
