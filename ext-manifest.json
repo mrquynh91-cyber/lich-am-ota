@@ -1,7 +1,8 @@
 {
-    "version":  "3.6.32",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@main/ext-bundle.zip?v=3.6.32",
-    "notes":  "Hoan thien song ngu Viet-Anh 100% moi muc Cai dat, Kham pha, AI \u0026 Doi song",
-    "sizeKB":  480.3,
-    "updatedAt":  1795937734902
+    "version":  "3.6.33",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c4291d8e2556425d9b325cec90963e5def9ffeb2/ext-bundle.zip",
+    "notes":  "Cap nhat Extension tuc thi khong cache (GitHub API + CDN pinned SHA)",
+    "sizeKB":  480.7,
+    "updatedAt":  1795938377727,
+    "commitSha":  "c4291d8e2556425d9b325cec90963e5def9ffeb2"
 }
