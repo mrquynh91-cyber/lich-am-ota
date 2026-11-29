@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.33",
-    "apkVersionCode":  419,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.33",
+    "version":  "3.6.34",
+    "apkVersionCode":  420,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.34",
     "apkUrl":  "",
-    "notes":  "Cap nhat Extension tuc thi khong cache (GitHub API + CDN pinned SHA)",
-    "sizeKB":  440.9,
-    "updatedAt":  1795938376628
+    "notes":  "Dich day du trang thai Android AlarmClock \u0026 cap nhat Extension tuc thi khong cache",
+    "sizeKB":  441.5,
+    "updatedAt":  1795939229436
 }
