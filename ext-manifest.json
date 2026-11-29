@@ -1,8 +1,8 @@
 {
-    "version":  "3.6.33",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c4291d8e2556425d9b325cec90963e5def9ffeb2/ext-bundle.zip",
-    "notes":  "Cap nhat Extension tuc thi khong cache (GitHub API + CDN pinned SHA)",
-    "sizeKB":  480.7,
-    "updatedAt":  1795938377727,
-    "commitSha":  "c4291d8e2556425d9b325cec90963e5def9ffeb2"
+    "version":  "3.6.34",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d0f9c1bb1f7f007eebc3c28c880bafc67e2160de/ext-bundle.zip",
+    "notes":  "Dich day du trang thai Android AlarmClock \u0026 cap nhat Extension tuc thi khong cache",
+    "sizeKB":  481.3,
+    "updatedAt":  1795939230489,
+    "commitSha":  "d0f9c1bb1f7f007eebc3c28c880bafc67e2160de"
 }
