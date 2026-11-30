@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.41",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@901604df6e19d4b48907d8de27363ca2aaf4163b/ext-bundle.zip",
-    "notes":  "Auto-reload Extension on F5 / switch back to Chrome (no chrome://extensions needed!) (v3.6.41)",
-    "sizeKB":  499,
-    "updatedAt":  1795949488977,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@61129fa4cab159922b6ea732822c3813da2f7f63/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "901604df6e19d4b48907d8de27363ca2aaf4163b"
+    "version":  "3.6.42",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7f245bdf3f27ce751a22bdb54fd6a5499f897b2f/ext-bundle.zip",
+    "notes":  "Sua loi giong noi tu go lai chu vao o chat Gemini sau khi bam Gui (v3.6.42)",
+    "sizeKB":  499.2,
+    "updatedAt":  1796036242070,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@0c9f7d092a4b108f18e6f0413738db84fefba1c8/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "7f245bdf3f27ce751a22bdb54fd6a5499f897b2f"
 }
