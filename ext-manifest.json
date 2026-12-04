@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.49",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6e67d672021c2c0b557f39ea01e0b65025c75e96/ext-bundle.zip",
-    "notes":  "Doi cau doc nhac nho tu nhien hon: \u0027Bay gio la 6 gio 30 chieu, ...\u0027 (v3.6.49)",
-    "sizeKB":  505.5,
-    "updatedAt":  1796379846383,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5b342a868e3507199e6781b33e0645352951f9e1/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "6e67d672021c2c0b557f39ea01e0b65025c75e96"
+    "version":  "3.6.50",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d71ba2f1f25a24cfb0a1710df9e2041fbbcabbc5/ext-bundle.zip",
+    "notes":  "Sua loi thoi tiet bao mua ao (mua phun nhe khi troi nang) bang bo loc chong nhieu luong mua (v3.6.50)",
+    "sizeKB":  506.7,
+    "updatedAt":  1796383851723,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7bb8abee35441d8c0851485496062c8787c6f773/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "d71ba2f1f25a24cfb0a1710df9e2041fbbcabbc5"
 }
