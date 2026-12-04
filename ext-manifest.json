@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.42",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7f245bdf3f27ce751a22bdb54fd6a5499f897b2f/ext-bundle.zip",
-    "notes":  "Sua loi giong noi tu go lai chu vao o chat Gemini sau khi bam Gui (v3.6.42)",
-    "sizeKB":  499.2,
-    "updatedAt":  1796036242070,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@0c9f7d092a4b108f18e6f0413738db84fefba1c8/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "7f245bdf3f27ce751a22bdb54fd6a5499f897b2f"
+    "version":  "3.6.43",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@ed7144e178696ea06cefbb7df4a88aedb1687ce9/ext-bundle.zip",
+    "notes":  "Nhac nho bang giong noi doc to khi den gio + nut bat/tat loa ngay canh nut Telegram (v3.6.43)",
+    "sizeKB":  500.6,
+    "updatedAt":  1796362448757,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5abfa9bc4207ccd19ec913ca63b7378542ccb8a3/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "ed7144e178696ea06cefbb7df4a88aedb1687ce9"
 }
