@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.44",
-    "apkVersionCode":  430,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.44",
+    "version":  "3.6.45",
+    "apkVersionCode":  431,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.45",
     "apkUrl":  "",
-    "notes":  "Mac dinh tat phat loa doc to, chi doc khi nguoi dung chu dong tich chon (v3.6.44)",
-    "sizeKB":  450.5,
-    "updatedAt":  1796362829936
+    "notes":  "Nang cap giong doc nhac nho tren PC dung Google Tieng Viet chuan giong het dien thoai Android (v3.6.45)",
+    "sizeKB":  452.1,
+    "updatedAt":  1796363378741
 }
