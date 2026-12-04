@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.47",
-    "apkVersionCode":  433,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.47",
+    "version":  "3.6.48",
+    "apkVersionCode":  434,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.48",
     "apkUrl":  "",
-    "notes":  "Mac dinh tat gui Telegram khi tao nhac nho moi + them khung gio phat loa doc to rieng cho PC va Dien thoai (v3.6.47)",
-    "sizeKB":  454.5,
-    "updatedAt":  1796378190163
+    "notes":  "Gemini AI va nhap nhanh tu dong bat tich Phat loa doc to khi noi \u0027phat ra loa / doc to\u0027 (khong ghi vao ghi chu) (v3.6.48)",
+    "sizeKB":  455.9,
+    "updatedAt":  1796379286270
 }
