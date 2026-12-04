@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.47",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@13853c301647c6a2771b6d5cb4bcce3c1f2d2d82/ext-bundle.zip",
-    "notes":  "Mac dinh tat gui Telegram khi tao nhac nho moi + them khung gio phat loa doc to rieng cho PC va Dien thoai (v3.6.47)",
-    "sizeKB":  503.9,
-    "updatedAt":  1796378191524,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f46ec77038d12bf6ea8d9d8f516e80bb6c0357d5/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "13853c301647c6a2771b6d5cb4bcce3c1f2d2d82"
+    "version":  "3.6.48",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d7cf144b2c516470765a52f330192cca8c9b7347/ext-bundle.zip",
+    "notes":  "Gemini AI va nhap nhanh tu dong bat tich Phat loa doc to khi noi \u0027phat ra loa / doc to\u0027 (khong ghi vao ghi chu) (v3.6.48)",
+    "sizeKB":  505.2,
+    "updatedAt":  1796379287458,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c12c01ab15b6b71da84efa263ced4d52ba6d5cb1/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "d7cf144b2c516470765a52f330192cca8c9b7347"
 }
