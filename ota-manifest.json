@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.46",
-    "apkVersionCode":  432,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.46",
+    "version":  "3.6.47",
+    "apkVersionCode":  433,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.47",
     "apkUrl":  "",
-    "notes":  "Nhac uong nuoc them 2 tuy chon doc lap: tieng rot nuoc va doc to giong noi Google Tieng Viet (v3.6.46)",
-    "sizeKB":  453.1,
-    "updatedAt":  1796365789296
+    "notes":  "Mac dinh tat gui Telegram khi tao nhac nho moi + them khung gio phat loa doc to rieng cho PC va Dien thoai (v3.6.47)",
+    "sizeKB":  454.5,
+    "updatedAt":  1796378190163
 }
