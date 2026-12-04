@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.43",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@ed7144e178696ea06cefbb7df4a88aedb1687ce9/ext-bundle.zip",
-    "notes":  "Nhac nho bang giong noi doc to khi den gio + nut bat/tat loa ngay canh nut Telegram (v3.6.43)",
+    "version":  "3.6.44",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@95ada416173642c13b4af5b1e4b021e0c8309f25/ext-bundle.zip",
+    "notes":  "Mac dinh tat phat loa doc to, chi doc khi nguoi dung chu dong tich chon (v3.6.44)",
     "sizeKB":  500.6,
-    "updatedAt":  1796362448757,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5abfa9bc4207ccd19ec913ca63b7378542ccb8a3/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "ed7144e178696ea06cefbb7df4a88aedb1687ce9"
+    "updatedAt":  1796362831166,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@81b245c841068c7fe8154a9d145513c51c23380c/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "95ada416173642c13b4af5b1e4b021e0c8309f25"
 }
