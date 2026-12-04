@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.43",
-    "apkVersionCode":  429,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.43",
+    "version":  "3.6.44",
+    "apkVersionCode":  430,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.44",
     "apkUrl":  "",
-    "notes":  "Nhac nho bang giong noi doc to khi den gio + nut bat/tat loa ngay canh nut Telegram (v3.6.43)",
+    "notes":  "Mac dinh tat phat loa doc to, chi doc khi nguoi dung chu dong tich chon (v3.6.44)",
     "sizeKB":  450.5,
-    "updatedAt":  1796362447484
+    "updatedAt":  1796362829936
 }
