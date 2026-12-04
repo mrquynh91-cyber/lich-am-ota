@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.48",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d7cf144b2c516470765a52f330192cca8c9b7347/ext-bundle.zip",
-    "notes":  "Gemini AI va nhap nhanh tu dong bat tich Phat loa doc to khi noi \u0027phat ra loa / doc to\u0027 (khong ghi vao ghi chu) (v3.6.48)",
-    "sizeKB":  505.2,
-    "updatedAt":  1796379287458,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c12c01ab15b6b71da84efa263ced4d52ba6d5cb1/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "d7cf144b2c516470765a52f330192cca8c9b7347"
+    "version":  "3.6.49",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6e67d672021c2c0b557f39ea01e0b65025c75e96/ext-bundle.zip",
+    "notes":  "Doi cau doc nhac nho tu nhien hon: \u0027Bay gio la 6 gio 30 chieu, ...\u0027 (v3.6.49)",
+    "sizeKB":  505.5,
+    "updatedAt":  1796379846383,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5b342a868e3507199e6781b33e0645352951f9e1/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "6e67d672021c2c0b557f39ea01e0b65025c75e96"
 }
