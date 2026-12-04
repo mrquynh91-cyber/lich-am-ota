@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.49",
-    "apkVersionCode":  435,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.49",
+    "version":  "3.6.50",
+    "apkVersionCode":  436,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.50",
     "apkUrl":  "",
-    "notes":  "Doi cau doc nhac nho tu nhien hon: \u0027Bay gio la 6 gio 30 chieu, ...\u0027 (v3.6.49)",
-    "sizeKB":  456.6,
-    "updatedAt":  1796379845068
+    "notes":  "Sua loi thoi tiet bao mua ao (mua phun nhe khi troi nang) bang bo loc chong nhieu luong mua (v3.6.50)",
+    "sizeKB":  457.8,
+    "updatedAt":  1796383850403
 }
