@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.45",
-    "apkVersionCode":  431,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.45",
+    "version":  "3.6.46",
+    "apkVersionCode":  432,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.46",
     "apkUrl":  "",
-    "notes":  "Nang cap giong doc nhac nho tren PC dung Google Tieng Viet chuan giong het dien thoai Android (v3.6.45)",
-    "sizeKB":  452.1,
-    "updatedAt":  1796363378741
+    "notes":  "Nhac uong nuoc them 2 tuy chon doc lap: tieng rot nuoc va doc to giong noi Google Tieng Viet (v3.6.46)",
+    "sizeKB":  453.1,
+    "updatedAt":  1796365789296
 }
