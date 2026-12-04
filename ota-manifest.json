@@ -1,10 +1,10 @@
 {
-    "version":  "3.6.51",
-    "apkVersionCode":  437,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.51",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.51/LichAmVietNam-v3.6.51-Android.apk",
+    "version":  "3.6.52",
+    "apkVersionCode":  438,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.52",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.52/LichAmVietNam-v3.6.52-Android.apk",
     "requireApk":  true,
-    "notes":  "Sua triet de thong bao day va loa doc nhac nho khi tat man hinh hoac dung app khac (VoiceAlarmService + dong bo nen Cloudflare D1 + AlarmClock uong nuoc + nut thu bao nen 5s).",
-    "sizeKB":  458.4,
-    "updatedAt":  1796384705922
+    "notes":  "Sua loi keu 2 tieng pop thong bao tren dien thoai: tach kenh im lang rieng cho VoiceAlarmService, chong trung bao 15s \u0026 chong keu kep WebView.",
+    "sizeKB":  458.5,
+    "updatedAt":  1796385249229
 }
