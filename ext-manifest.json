@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.51",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@a5d4ccd58b57d3065cebebb65ed967dfcab574f1/ext-bundle.zip",
-    "notes":  "Sua triet de thong bao day va loa doc nhac nho khi tat man hinh hoac dung app khac (VoiceAlarmService + dong bo nen Cloudflare D1 + AlarmClock uong nuoc + nut thu bao nen 5s).",
+    "version":  "3.6.52",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8274bd57722941805e9887ab817a56848fe554c0/ext-bundle.zip",
+    "notes":  "Sua loi keu 2 tieng pop thong bao tren dien thoai: tach kenh im lang rieng cho VoiceAlarmService, chong trung bao 15s \u0026 chong keu kep WebView.",
     "sizeKB":  506.7,
-    "updatedAt":  1796384707041,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@2dc761c60ad8ece4f761a2db58524a5fd98a1519/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "a5d4ccd58b57d3065cebebb65ed967dfcab574f1"
+    "updatedAt":  1796385250406,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@373eb76abd01592c6334f34cbfd85c3e8da6c67f/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "8274bd57722941805e9887ab817a56848fe554c0"
 }
