@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.42",
-    "apkVersionCode":  428,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.42",
+    "version":  "3.6.43",
+    "apkVersionCode":  429,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.43",
     "apkUrl":  "",
-    "notes":  "Sua loi giong noi tu go lai chu vao o chat Gemini sau khi bam Gui (v3.6.42)",
-    "sizeKB":  449.1,
-    "updatedAt":  1796036240786
+    "notes":  "Nhac nho bang giong noi doc to khi den gio + nut bat/tat loa ngay canh nut Telegram (v3.6.43)",
+    "sizeKB":  450.5,
+    "updatedAt":  1796362447484
 }
