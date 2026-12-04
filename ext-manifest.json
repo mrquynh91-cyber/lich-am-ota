@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.45",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8824226425190064c36dd67b81c33ad9285730f0/ext-bundle.zip",
-    "notes":  "Nang cap giong doc nhac nho tren PC dung Google Tieng Viet chuan giong het dien thoai Android (v3.6.45)",
-    "sizeKB":  502,
-    "updatedAt":  1796363379915,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@719135e7432f363212e98870c9c60a8e596ea343/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "8824226425190064c36dd67b81c33ad9285730f0"
+    "version":  "3.6.46",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7f8b7dc44854bbe80a69e014b9d600c5a856c094/ext-bundle.zip",
+    "notes":  "Nhac uong nuoc them 2 tuy chon doc lap: tieng rot nuoc va doc to giong noi Google Tieng Viet (v3.6.46)",
+    "sizeKB":  502.5,
+    "updatedAt":  1796365790484,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6fe5e17612e92508a368d559284a5f2267975fe2/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "7f8b7dc44854bbe80a69e014b9d600c5a856c094"
 }
