@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.48",
-    "apkVersionCode":  434,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.48",
+    "version":  "3.6.49",
+    "apkVersionCode":  435,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.49",
     "apkUrl":  "",
-    "notes":  "Gemini AI va nhap nhanh tu dong bat tich Phat loa doc to khi noi \u0027phat ra loa / doc to\u0027 (khong ghi vao ghi chu) (v3.6.48)",
-    "sizeKB":  455.9,
-    "updatedAt":  1796379286270
+    "notes":  "Doi cau doc nhac nho tu nhien hon: \u0027Bay gio la 6 gio 30 chieu, ...\u0027 (v3.6.49)",
+    "sizeKB":  456.6,
+    "updatedAt":  1796379845068
 }
