@@ -1,0 +1,67 @@
+{
+  "hubTitle": "QUYNH APP HUB — CAI DAT & CAP NHAT 1 CHAM",
+  "author": "DINH VAN QUYNH - 0868.00.2468",
+  "updatedAt": "2026-12-06",
+  "apps": [
+    {
+      "id": "licham",
+      "name": "Lich Am Viet Nam — Chrome / Edge / Coc Coc Extension",
+      "webName": "Lịch Âm Việt Nam — Extension trình duyệt",
+      "desc": "Tu dong tim thu muc cu hoac cai moi, tai ban moi nhat, giu 100% du lieu",
+      "webDesc": "Tự động tìm thư mục Extension trên Chrome/Edge/Brave/Cốc Cốc, tải & cập nhật giữ nguyên 100% dữ liệu.",
+      "category": "PC Extension",
+      "type": "chrome-ext-manifest",
+      "manifestApiUrl": "https://api.github.com/repos/mrquynh91-cyber/lich-am-ota/contents/ext-manifest.json?ref=main",
+      "manifestFallbackUrl": "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ext-manifest.json",
+      "detectFile": "lunar.js",
+      "defaultFolder": "LichAmVN-Extension"
+    },
+    {
+      "id": "licham-pc",
+      "name": "Lich Am Viet Nam — App Windows Khay He Thong (PC Tray)",
+      "webName": "Lịch Âm Việt Nam — App Windows Khay Hệ Thống",
+      "desc": "Cai/cap nhat app chay nen Windows, tao shortcut Desktop + tu chay khi mo may",
+      "webDesc": "Ứng dụng Windows độc lập chạy khay hệ thống, nhắc giờ & phát loa ngay cả khi tắt Chrome.",
+      "category": "Windows App",
+      "type": "windows-zip-app",
+      "releaseRepo": "mrquynh91-cyber/lich-am-ota",
+      "assetPattern": "*PC-App*.zip",
+      "fallbackZipUrl": "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/pc-latest/LichAmVietNam-PC-App.zip",
+      "installFolder": "LichAmVietNamPC",
+      "exeName": "LichAmVietNam.exe",
+      "iconName": "app.ico",
+      "processName": "LichAmVietNam",
+      "shortcutName": "Lich Am Viet Nam",
+      "startupRegName": "LichAmVietNamPC",
+      "startupArgs": "--tray",
+      "launchArgs": ""
+    },
+    {
+      "id": "licham-apk",
+      "name": "Lich Am Viet Nam — Tai file cai dat Android (.apk)",
+      "webName": "Lịch Âm Việt Nam — Android APK",
+      "desc": "Tai ban APK Android moi nhat ve thu muc Downloads\\QuynhApps",
+      "webDesc": "Tải file APK Android mới nhất (hỗ trợ Android 7–16, cài đè giữ nguyên dữ liệu).",
+      "category": "Android APK",
+      "type": "download-file",
+      "manifestApiUrl": "https://api.github.com/repos/mrquynh91-cyber/lich-am-ota/contents/ota-manifest.json?ref=main",
+      "manifestFallbackUrl": "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-manifest.json",
+      "manifestUrlField": "apkUrl",
+      "releaseRepo": "mrquynh91-cyber/lich-am-ota",
+      "assetPattern": "*.apk",
+      "defaultFileName": "LichAmVietNam-Android.apk"
+    },
+    {
+      "id": "hieudon",
+      "name": "HieuDon / So Kham Gia Dinh (MedLensAI) — Android (.apk)",
+      "webName": "HiểuĐơn / Sổ Khám Gia Đình (MedLensAI) — Android APK",
+      "desc": "Tai ban APK moi nhat tu GitHub Release ve thu muc Downloads\\QuynhApps",
+      "webDesc": "Ứng dụng đọc đơn thuốc AI & theo dõi chỉ số xét nghiệm gia đình (Android APK).",
+      "category": "Android APK",
+      "type": "download-file",
+      "releaseRepo": "mrquynh91-cyber/nhac-thuoc",
+      "assetPattern": "*.apk",
+      "defaultFileName": "HieuDon-Android.apk"
+    }
+  ]
+}
