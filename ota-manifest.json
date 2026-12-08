@@ -1,10 +1,10 @@
 {
-    "version":  "3.6.52",
-    "apkVersionCode":  438,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.52",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.52/LichAmVietNam-v3.6.52-Android.apk",
-    "requireApk":  true,
-    "notes":  "Sua loi keu 2 tieng pop thong bao tren dien thoai: tach kenh im lang rieng cho VoiceAlarmService, chong trung bao 15s \u0026 chong keu kep WebView.",
-    "sizeKB":  458.5,
-    "updatedAt":  1796385249229
+    "version":  "3.6.53",
+    "apkVersionCode":  439,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.53",
+    "apkUrl":  "",
+    "requireApk":  false,
+    "notes":  "Sua triet de gui trung thong bao Telegram (Le Tet, Mung 1, Ram \u0026 nhac nho): thong nhat 1 khoa D1 chung cho moi thiet bi + thu lai 3 lan khi may moi thuc day + chong chay dong thoi.",
+    "sizeKB":  458.8,
+    "updatedAt":  1796695440914
 }
