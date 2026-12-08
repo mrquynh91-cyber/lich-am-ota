@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.52",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8274bd57722941805e9887ab817a56848fe554c0/ext-bundle.zip",
-    "notes":  "Sua loi keu 2 tieng pop thong bao tren dien thoai: tach kenh im lang rieng cho VoiceAlarmService, chong trung bao 15s \u0026 chong keu kep WebView.",
-    "sizeKB":  506.7,
-    "updatedAt":  1796385250406,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@373eb76abd01592c6334f34cbfd85c3e8da6c67f/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "8274bd57722941805e9887ab817a56848fe554c0"
+    "version":  "3.6.53",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7f1ec3e0be90d3d0a26274e87e9ec0f7a487a89c/ext-bundle.zip",
+    "notes":  "Sua triet de gui trung thong bao Telegram (Le Tet, Mung 1, Ram \u0026 nhac nho): thong nhat 1 khoa D1 chung cho moi thiet bi + thu lai 3 lan khi may moi thuc day + chong chay dong thoi.",
+    "sizeKB":  507.1,
+    "updatedAt":  1796695442103,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@badd0dc7648ad0d07bbfc1365bbbc0ba4013fce6/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "7f1ec3e0be90d3d0a26274e87e9ec0f7a487a89c"
 }
