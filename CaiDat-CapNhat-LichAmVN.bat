@@ -142,6 +142,28 @@ try {
     Write-Host "  [OK] Da cap nhat xong -> v$newV tai: $destDir" -ForegroundColor Green
   }
 
+  # Also update installed Windows PC System Tray App (%LOCALAPPDATA%\LichAmVietNamPC\www) if present, preserving desktop-bridge.js!
+  $pcAppWww = Join-Path $env:LOCALAPPDATA 'LichAmVietNamPC\www'
+  if ((Test-Path $pcAppWww) -and (Test-Path (Join-Path $pcAppWww 'desktop-bridge.js'))) {
+    Get-ChildItem -Path $tmpExtract -Force | Where-Object { $_.Name -notin @('desktop-bridge.js', 'desktop-daemon.js') } | ForEach-Object {
+      $dst = Join-Path $pcAppWww $_.Name
+      if ($_.PSIsContainer) {
+        Copy-Item -Path $_.FullName -Destination $pcAppWww -Recurse -Force
+      } else {
+        Copy-Item -Path $_.FullName -Destination $dst -Force
+      }
+    }
+    $pcPopup = Join-Path $pcAppWww 'popup.html'
+    if (Test-Path $pcPopup) {
+      $pTxt = Get-Content $pcPopup -Raw -Encoding UTF8
+      if ($pTxt -notmatch 'desktop-bridge\.js') {
+        $pTxt = $pTxt -replace '<script type="module" src="popup\.js"></script>', "<script src=`"desktop-bridge.js`"></script>`r`n  <script type=`"module`" src=`"desktop-daemon.js`"></script>`r`n  <script type=`"module`" src=`"popup.js`"></script>"
+        [System.IO.File]::WriteAllText($pcPopup, $pTxt, [System.Text.UTF8Encoding]::new($false))
+      }
+    }
+    Write-Host "  [OK] Da dong bo luon App PC Khay He Thong -> v$remoteVer tai: $pcAppWww" -ForegroundColor Green
+  }
+
   Write-Host ""
   if ($isFirstInstall) {
     $firstPath = $targets[0]
