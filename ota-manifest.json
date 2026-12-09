@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.55",
-    "apkVersionCode":  441,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.55",
-    "bundleSha256":  "79b6fd09c545030c2f57bd89ffe0071874b1fc2d306ebd001861fc75f7ee8658",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.55/LichAmVietNam-v3.6.55-Android.apk",
-    "requireApk":  true,
-    "notes":  "Ban phat hanh v3.6.55: nen \u0026 bao ve toan bo ma nguon phat hanh tren Android, Windows PC va Extension.",
-    "sizeKB":  774.4,
-    "updatedAt":  1796809575425
+    "version":  "3.6.56",
+    "apkVersionCode":  442,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.56",
+    "bundleSha256":  "9bde089d975723e9335af0efed7797f81d792f0ca93d664130a2376ca0fe4284",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.56/LichAmVietNam-v3.6.56-Android.apk",
+    "requireApk":  false,
+    "notes":  "Sua dứt điểm lỗi kết nối Gemini AI trên điện thoại Android (CORS preflight v3.6.56).",
+    "sizeKB":  771.7,
+    "updatedAt":  1796828477955
 }
