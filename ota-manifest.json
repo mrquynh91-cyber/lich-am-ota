@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.56",
-    "apkVersionCode":  442,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.56",
-    "bundleSha256":  "9bde089d975723e9335af0efed7797f81d792f0ca93d664130a2376ca0fe4284",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.56/LichAmVietNam-v3.6.56-Android.apk",
+    "version":  "3.6.57",
+    "apkVersionCode":  443,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.57",
+    "bundleSha256":  "e2a2b8c88139c1f51632ea2b289605a64c1b79b6084e731815bb26e5fcb564c8",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.57/LichAmVietNam-v3.6.57-Android.apk",
     "requireApk":  false,
-    "notes":  "Sua dứt điểm lỗi kết nối Gemini AI trên điện thoại Android (CORS preflight v3.6.56).",
-    "sizeKB":  771.7,
-    "updatedAt":  1796828477955
+    "notes":  "v3.6.57: Khoi phuc khung le giao dien chuan \u0026 nut Them (+) o goc duoi; tang toc Gemini AI phan hoi nhanh ~1.5-2.5 giay.",
+    "sizeKB":  774.5,
+    "updatedAt":  1796849845176
 }
