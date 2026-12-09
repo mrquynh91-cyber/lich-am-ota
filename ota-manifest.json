@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.57",
-    "apkVersionCode":  443,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.57",
-    "bundleSha256":  "e2a2b8c88139c1f51632ea2b289605a64c1b79b6084e731815bb26e5fcb564c8",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.57/LichAmVietNam-v3.6.57-Android.apk",
+    "version":  "3.6.58",
+    "apkVersionCode":  444,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.58",
+    "bundleSha256":  "fba5ad980fcdc3596058257683bd8e7d55387e20054a85bc8161dbe0afb0b3e4",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.58/LichAmVietNam-v3.6.58-Android.apk",
     "requireApk":  false,
-    "notes":  "v3.6.57: Khoi phuc khung le giao dien chuan \u0026 nut Them (+) o goc duoi; tang toc Gemini AI phan hoi nhanh ~1.5-2.5 giay.",
-    "sizeKB":  774.5,
-    "updatedAt":  1796849845176
+    "notes":  "v3.6.58: Dong bo chuan so phien ban hien thi v3.6.58, khoi phuc giao dien \u0026 nut Them (+), tang toc Gemini AI ~1.5s.",
+    "sizeKB":  773.1,
+    "updatedAt":  1796859026000
 }
