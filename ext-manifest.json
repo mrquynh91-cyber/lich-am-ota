@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.55",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f46f894b2068c025ab1c6a9a6e352279ff3211bb/ext-bundle.zip",
-    "notes":  "Ban phat hanh v3.6.55: nen \u0026 bao ve toan bo ma nguon phat hanh tren Android, Windows PC va Extension.",
-    "sizeKB":  838.9,
-    "updatedAt":  1796809589171,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@df71deb2002814e66b6ad87305069da40f06bed2/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "f46f894b2068c025ab1c6a9a6e352279ff3211bb"
+    "version":  "3.6.56",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8b66873dceb98e78c82cb1154bbaaa8171f1269a/ext-bundle.zip",
+    "notes":  "Sua dứt điểm lỗi kết nối Gemini AI trên điện thoại Android (CORS preflight v3.6.56).",
+    "sizeKB":  840.2,
+    "updatedAt":  1796828490571,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@152837d659c6c2d7fae3757ebeb6fa76d37c2436/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "8b66873dceb98e78c82cb1154bbaaa8171f1269a"
 }
