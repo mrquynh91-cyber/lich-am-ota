@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.56",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8b66873dceb98e78c82cb1154bbaaa8171f1269a/ext-bundle.zip",
-    "notes":  "Sua dứt điểm lỗi kết nối Gemini AI trên điện thoại Android (CORS preflight v3.6.56).",
-    "sizeKB":  840.2,
-    "updatedAt":  1796828490571,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@152837d659c6c2d7fae3757ebeb6fa76d37c2436/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "8b66873dceb98e78c82cb1154bbaaa8171f1269a"
+    "version":  "3.6.57",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5206c02b427cc68b7be17bb7526259c2b333165d/ext-bundle.zip",
+    "notes":  "v3.6.57: Khoi phuc khung le giao dien chuan \u0026 nut Them (+) o goc duoi; tang toc Gemini AI phan hoi nhanh ~1.5-2.5 giay.",
+    "sizeKB":  841.2,
+    "updatedAt":  1796849855317,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@fa40af08b8638ec893612ad26dc351ea9615a0b7/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "5206c02b427cc68b7be17bb7526259c2b333165d"
 }
