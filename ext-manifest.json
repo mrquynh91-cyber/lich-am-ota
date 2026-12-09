@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.57",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@5206c02b427cc68b7be17bb7526259c2b333165d/ext-bundle.zip",
-    "notes":  "v3.6.57: Khoi phuc khung le giao dien chuan \u0026 nut Them (+) o goc duoi; tang toc Gemini AI phan hoi nhanh ~1.5-2.5 giay.",
-    "sizeKB":  841.2,
-    "updatedAt":  1796849855317,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@fa40af08b8638ec893612ad26dc351ea9615a0b7/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "5206c02b427cc68b7be17bb7526259c2b333165d"
+    "version":  "3.6.58",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c6892dcfcaf87fc33083d4d86a2c1df73d4e0d23/ext-bundle.zip",
+    "notes":  "v3.6.58: Dong bo chuan so phien ban hien thi v3.6.58, khoi phuc giao dien \u0026 nut Them (+), tang toc Gemini AI ~1.5s.",
+    "sizeKB":  841.7,
+    "updatedAt":  1796859035798,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f55cd96bf32afc1ec71aed9ddef2da1883462bd8/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "c6892dcfcaf87fc33083d4d86a2c1df73d4e0d23"
 }
