@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.54",
-    "apkVersionCode":  440,
-    "bundleUrl":  "ota-bundle.zip?v=3.6.54",
-    "bundleSha256":  "d9a014adf38ac2896a0afdd9cb8446fb2e640dcbf632b848101768e39c6db832",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.54/LichAmVietNam-v3.6.54-Android.apk",
+    "version":  "3.6.55",
+    "apkVersionCode":  441,
+    "bundleUrl":  "ota-bundle.zip?v=3.6.55",
+    "bundleSha256":  "79b6fd09c545030c2f57bd89ffe0071874b1fc2d306ebd001861fc75f7ee8658",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.55/LichAmVietNam-v3.6.55-Android.apk",
     "requireApk":  true,
-    "notes":  "Nang cap bao mat toan dien v3.6.54: xoa bo hoan toan token tinh khoi ma nguon, bat Ma hoa dau-cuoi E2EE (AES-256-GCM), khoa allowBackup=false, xac thuc SHA-256 cho OTA.",
-    "sizeKB":  460.7,
-    "updatedAt":  1796700591840
+    "notes":  "Ban phat hanh v3.6.55: nen \u0026 bao ve toan bo ma nguon phat hanh tren Android, Windows PC va Extension.",
+    "sizeKB":  774.4,
+    "updatedAt":  1796809575425
 }
