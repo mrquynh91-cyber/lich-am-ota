@@ -1,7 +1,7 @@
 {
   "hubTitle": "QUYNH APP HUB — CAI DAT & CAP NHAT 1 CHAM",
   "author": "DINH VAN QUYNH - 0868.00.2468",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-10",
   "apps": [
     {
       "id": "licham-pc",
@@ -72,6 +72,20 @@
       "releaseRepo": "mrquynh91-cyber/nhac-thuoc",
       "assetPattern": "*.apk",
       "defaultFileName": "HieuDon-Android.apk"
+    },
+    {
+      "id": "angihomnay",
+      "platform": "android",
+      "icon": "🍽️",
+      "name": "An Gi Hom Nay — Quan ly Tu do & Thuc don AI (.apk)",
+      "webName": "Ăn Gì Hôm Nay — Tủ đồ & Thực đơn AI",
+      "desc": "Tai ban APK moi nhat tu GitHub Release ve thu muc Downloads\\QuynhApps",
+      "webDesc": "Quét ảnh thực phẩm & hạn sử dụng bằng Gemini AI, nhắc đồ sắp hết hạn, gợi ý thực đơn & đi chợ khép kín. Bấm tải APK cài đặt ngay!",
+      "category": "Android APK",
+      "type": "download-file",
+      "releaseRepo": "mrquynh91-cyber/an-gi-hom-nay",
+      "assetPattern": "*.apk",
+      "defaultFileName": "AnGiHomNay-Android.apk"
     }
   ]
 }
