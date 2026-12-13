@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.60",
+    "version":  "3.6.61",
     "apkVersionCode":  446,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.60",
-    "bundleSha256":  "bd48bf9844149fd3773f156a62a2ed59ae69e4bb967d638c5cd67776ffe214bb",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.60/LichAmVietNam-v3.6.60-Android.apk",
-    "requireApk":  true,
-    "notes":  "v3.6.60: Widget Lich Ngay \u0026 Thoi Tiet co ban do Viet Nam (Hoang Sa, Truong Sa) + cham GPS phat sang theo vi tri thuc te \u0026 3 cot du bao Chieu/Toi/Dem.",
-    "sizeKB":  413.8,
-    "updatedAt":  1797139597905
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.61",
+    "bundleSha256":  "3f2d52adf316f2774245fa06d01d00d6d314d491dca47bdac24db9c83c9d28cd",
+    "apkUrl":  "",
+    "requireApk":  false,
+    "notes":  "v3.6.61: Toi uu bo cuc gon gang muc Thoi diem nhac truoc, Gio bao le \u0026 Khung gio phat loa doc to tren Mobile va PC.",
+    "sizeKB":  414,
+    "updatedAt":  1797143031322
 }
