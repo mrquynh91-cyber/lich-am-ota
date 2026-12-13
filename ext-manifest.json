@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.66",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@13018e553e49fcbac1a23c203a176c161865a8a3/ext-bundle.zip",
-    "notes":  "v3.6.66: Widget Dinh Mui 2027 (De Vang chim o giua + Ban do GPS) ho tro keo gian tu do 4x3, 4x4, 4x5, 4x6 khong meo logo!",
-    "sizeKB":  758.8,
-    "updatedAt":  1797146264785,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@39b108ccd6011302cabca105f4b3011b30d48070/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "13018e553e49fcbac1a23c203a176c161865a8a3"
+    "version":  "3.6.67",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6da04a6e5de659f83cccf4b656dc049b4f8b702b/ext-bundle.zip",
+    "notes":  "v3.6.67: Sua hien thi thang 11 Am lich (khong ghi thang Mot); thay logo nguyen con De Vang de thuong toan than \u0026 bo chu Dinh Mui 2027; tu dong dien Gio tot, Dem nguoc, Lich tuan \u0026 nhac nho khi keo gian 4x4-4x6!",
+    "sizeKB":  751.3,
+    "updatedAt":  1797147353799,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@ea8d04f7c988dfae12bade44cf8814ca7b84c083/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "6da04a6e5de659f83cccf4b656dc049b4f8b702b"
 }
