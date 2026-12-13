@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.67",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@6da04a6e5de659f83cccf4b656dc049b4f8b702b/ext-bundle.zip",
-    "notes":  "v3.6.67: Sua hien thi thang 11 Am lich (khong ghi thang Mot); thay logo nguyen con De Vang de thuong toan than \u0026 bo chu Dinh Mui 2027; tu dong dien Gio tot, Dem nguoc, Lich tuan \u0026 nhac nho khi keo gian 4x4-4x6!",
+    "version":  "3.6.68",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@3eeef61ddb332afebfaa3cdfa94ae33586ed0a50/ext-bundle.zip",
+    "notes":  "v3.6.68: Them Widget Lich Ngay \u0026 Ban do Chuan (4x3 co dinh ty le), thay linh vat De Vang 24K phong thuy Dinh Mui 2027 quay mat sang phai, va lap day man hinh 4x6 bang Lich Thang day du khong con khoang trong.",
     "sizeKB":  751.3,
-    "updatedAt":  1797147353799,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@ea8d04f7c988dfae12bade44cf8814ca7b84c083/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "6da04a6e5de659f83cccf4b656dc049b4f8b702b"
+    "updatedAt":  1797151158852,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9437a7c3291325353a74f6d9e6bcee6cbd1fbd6d/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "3eeef61ddb332afebfaa3cdfa94ae33586ed0a50"
 }
