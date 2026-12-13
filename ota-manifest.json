@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.69",
-    "apkVersionCode":  454,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.69",
-    "bundleSha256":  "2ec47c6ad6ab201550343b08abfceea690e6f889802667c3b6f76f35fef3944f",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.69/LichAmVietNam-v3.6.69-Android.apk",
+    "version":  "3.6.70",
+    "apkVersionCode":  455,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.70",
+    "bundleSha256":  "b491626516f066054baa90aa25a213245cb110cec1f727c4082ecbbc32b77ba8",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.70/LichAmVietNam-v3.6.70-Android.apk",
     "requireApk":  true,
-    "notes":  "v3.6.69: Sua loi cat thanh thoi tiet khi thu nho Widget ve 4x3 (nang nguong chieu cao co gian an toan theo co chu).",
+    "notes":  "v3.6.70: Can chinh chuan 4 muc co gian Widget (4x3, 4x4, 4x5, 4x6) theo luoi ColorOS/Android, neo thanh thoi tiet sat day khong bao gio ho duoi hay cat chu.",
     "sizeKB":  416.5,
-    "updatedAt":  1797156861028
+    "updatedAt":  1797157477341
 }
