@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.67",
-    "apkVersionCode":  452,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.67",
-    "bundleSha256":  "7d4f4b23d4d33054d0b5f50f9c910a02ea9e19bc63ea14dd2ded20df3a1bf6b5",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.67/LichAmVietNam-v3.6.67-Android.apk",
+    "version":  "3.6.68",
+    "apkVersionCode":  453,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.68",
+    "bundleSha256":  "2f7fb171b0329df84239e773678bda3a8f955296da0dcc0e6cc39c706dad33a4",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.68/LichAmVietNam-v3.6.68-Android.apk",
     "requireApk":  true,
-    "notes":  "v3.6.67: Sua hien thi thang 11 Am lich (khong ghi thang Mot); thay logo nguyen con De Vang de thuong toan than \u0026 bo chu Dinh Mui 2027; tu dong dien Gio tot, Dem nguoc, Lich tuan \u0026 nhac nho khi keo gian 4x4-4x6!",
+    "notes":  "v3.6.68: Them Widget Lich Ngay \u0026 Ban do Chuan (4x3 co dinh ty le), thay linh vat De Vang 24K phong thuy Dinh Mui 2027 quay mat sang phai, va lap day man hinh 4x6 bang Lich Thang day du khong con khoang trong.",
     "sizeKB":  416.5,
-    "updatedAt":  1797147340391
+    "updatedAt":  1797151146324
 }
