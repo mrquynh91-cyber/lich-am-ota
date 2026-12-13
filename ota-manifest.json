@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.61",
-    "apkVersionCode":  446,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.61",
-    "bundleSha256":  "3f2d52adf316f2774245fa06d01d00d6d314d491dca47bdac24db9c83c9d28cd",
-    "apkUrl":  "",
-    "requireApk":  false,
-    "notes":  "v3.6.61: Toi uu bo cuc gon gang muc Thoi diem nhac truoc, Gio bao le \u0026 Khung gio phat loa doc to tren Mobile va PC.",
-    "sizeKB":  414,
-    "updatedAt":  1797143031322
+    "version":  "3.6.62",
+    "apkVersionCode":  447,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.62",
+    "bundleSha256":  "76c403177a2694541204cdea8ace3d23189f502e4930f40c6d211ba4b8e8150d",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.62/LichAmVietNam-v3.6.62-Android.apk",
+    "requireApk":  true,
+    "notes":  "v3.6.62: Them thanh chinh do trong suot 0-100% \u0026 3 mau nen cho 4 Widget + an ten Widget ngoai man hinh chinh.",
+    "sizeKB":  415.6,
+    "updatedAt":  1797143713497
 }
