@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.63",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@566a98b01dbd26fc45b283fc22e15056609ad809/ext-bundle.zip",
-    "notes":  "v3.6.63: Them 4 Widget le hoi Noel 2026 \u0026 Tet Dinh Mui 2027 (Noel An Lanh, Dem Nguoc Tet 2027, Lich Ngay Tet Do, Mini Le Hoi 1x1) - tong 8 Widget!",
+    "version":  "3.6.64",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7d5df3d379e174e485db8cdedc7e35704ea69728/ext-bundle.zip",
+    "notes":  "v3.6.64: Them tuy chinh 5 kieu Font chu (Hien dai, Co dien, Thu phap, Gon gang, So dien tu) \u0026 thanh keo Co chu 80%-130% ap dung tuc thi cho ca 8 Widget!",
     "sizeKB":  758.8,
-    "updatedAt":  1797144543982,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@29ff079f5c17393957f2e06508d50fdda80da022/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "566a98b01dbd26fc45b283fc22e15056609ad809"
+    "updatedAt":  1797145180503,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b06d65745f1ac9bc9a4794b08553df2b8632d094/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "7d5df3d379e174e485db8cdedc7e35704ea69728"
 }
