@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.65",
-    "apkVersionCode":  450,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.65",
-    "bundleSha256":  "a2d31268d4340a8f332991c0193f8e26a152bcde52f57e9ea6ad0db836fcd72a",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.65/LichAmVietNam-v3.6.65-Android.apk",
+    "version":  "3.6.66",
+    "apkVersionCode":  451,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.66",
+    "bundleSha256":  "ca37b6a0256e4b4718c5f7f107562abf9f970e2772e47926b23b4e89a6454a59",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.66/LichAmVietNam-v3.6.66-Android.apk",
     "requireApk":  true,
-    "notes":  "v3.6.65: Them Widget thu 9 - Lich Ngay \u0026 Ban do GPS kem logo linh vat De Vang Dinh Mui 2027 dang chim (watermark) o giua!",
+    "notes":  "v3.6.66: Widget Dinh Mui 2027 (De Vang chim o giua + Ban do GPS) ho tro keo gian tu do 4x3, 4x4, 4x5, 4x6 khong meo logo!",
     "sizeKB":  416.5,
-    "updatedAt":  1797145886728
+    "updatedAt":  1797146252757
 }
