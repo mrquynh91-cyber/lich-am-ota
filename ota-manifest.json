@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.59",
-    "apkVersionCode":  445,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.59",
-    "bundleSha256":  "434e7ef2ed06f3825e48d6bb4e2705cea9ac55c9e1cf8ffd72d3dd8cc9a1d636",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.59/LichAmVietNam-v3.6.59-Android.apk",
+    "version":  "3.6.60",
+    "apkVersionCode":  446,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.60",
+    "bundleSha256":  "bd48bf9844149fd3773f156a62a2ed59ae69e4bb967d638c5cd67776ffe214bb",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.60/LichAmVietNam-v3.6.60-Android.apk",
     "requireApk":  true,
-    "notes":  "v3.6.59: Bo 4 Widget man hinh chinh kinh mo (1x1, Ngay+Thoi tiet, Lich thang 7x6, Dem nguoc) + ban Release sach tranh bao nham Bkav.",
-    "sizeKB":  413.6,
-    "updatedAt":  1797138134182
+    "notes":  "v3.6.60: Widget Lich Ngay \u0026 Thoi Tiet co ban do Viet Nam (Hoang Sa, Truong Sa) + cham GPS phat sang theo vi tri thuc te \u0026 3 cot du bao Chieu/Toi/Dem.",
+    "sizeKB":  413.8,
+    "updatedAt":  1797139597905
 }
