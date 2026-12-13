@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.62",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@631cf536a657097ea6eadace47b2b4292c1bf003/ext-bundle.zip",
-    "notes":  "v3.6.62: Them thanh chinh do trong suot 0-100% \u0026 3 mau nen cho 4 Widget + an ten Widget ngoai man hinh chinh.",
+    "version":  "3.6.63",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@566a98b01dbd26fc45b283fc22e15056609ad809/ext-bundle.zip",
+    "notes":  "v3.6.63: Them 4 Widget le hoi Noel 2026 \u0026 Tet Dinh Mui 2027 (Noel An Lanh, Dem Nguoc Tet 2027, Lich Ngay Tet Do, Mini Le Hoi 1x1) - tong 8 Widget!",
     "sizeKB":  758.8,
-    "updatedAt":  1797143724822,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8f0b373ce9117f0374c580b1de9cfeb767baba93/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "631cf536a657097ea6eadace47b2b4292c1bf003"
+    "updatedAt":  1797144543982,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@29ff079f5c17393957f2e06508d50fdda80da022/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "566a98b01dbd26fc45b283fc22e15056609ad809"
 }
