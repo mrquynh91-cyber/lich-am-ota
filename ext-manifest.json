@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.65",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@64c801716065ef2d05b8e531c3c933b17c4af3b2/ext-bundle.zip",
-    "notes":  "v3.6.65: Them Widget thu 9 - Lich Ngay \u0026 Ban do GPS kem logo linh vat De Vang Dinh Mui 2027 dang chim (watermark) o giua!",
+    "version":  "3.6.66",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@13018e553e49fcbac1a23c203a176c161865a8a3/ext-bundle.zip",
+    "notes":  "v3.6.66: Widget Dinh Mui 2027 (De Vang chim o giua + Ban do GPS) ho tro keo gian tu do 4x3, 4x4, 4x5, 4x6 khong meo logo!",
     "sizeKB":  758.8,
-    "updatedAt":  1797145898392,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9752a6b178aea02ed2f8eafc7502e59491c2a838/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "64c801716065ef2d05b8e531c3c933b17c4af3b2"
+    "updatedAt":  1797146264785,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@39b108ccd6011302cabca105f4b3011b30d48070/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "13018e553e49fcbac1a23c203a176c161865a8a3"
 }
