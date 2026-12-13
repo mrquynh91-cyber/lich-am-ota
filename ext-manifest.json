@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.59",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9942d79120c784f280d35de784f0c0b00fddfea8/ext-bundle.zip",
-    "notes":  "v3.6.59: Bo 4 Widget man hinh chinh kinh mo (1x1, Ngay+Thoi tiet, Lich thang 7x6, Dem nguoc) + ban Release sach tranh bao nham Bkav.",
+    "version":  "3.6.60",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f73b4e61c36e722df6423f688f296ce2e69af651/ext-bundle.zip",
+    "notes":  "v3.6.60: Widget Lich Ngay \u0026 Thoi Tiet co ban do Viet Nam (Hoang Sa, Truong Sa) + cham GPS phat sang theo vi tri thuc te \u0026 3 cot du bao Chieu/Toi/Dem.",
     "sizeKB":  758.7,
-    "updatedAt":  1797138147845,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c85653c3c1e675ee8177232fde0df0be973c1c7e/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "9942d79120c784f280d35de784f0c0b00fddfea8"
+    "updatedAt":  1797139610012,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@68f2eaa86f3eb8feddff51dadbf25526115f45d9/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "f73b4e61c36e722df6423f688f296ce2e69af651"
 }
