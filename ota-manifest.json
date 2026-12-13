@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.62",
-    "apkVersionCode":  447,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.62",
-    "bundleSha256":  "76c403177a2694541204cdea8ace3d23189f502e4930f40c6d211ba4b8e8150d",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.62/LichAmVietNam-v3.6.62-Android.apk",
+    "version":  "3.6.63",
+    "apkVersionCode":  448,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.63",
+    "bundleSha256":  "bd7aceca9100a7df1bf59726e3dc10da17b34aa5e855322062b8016b85a64984",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.63/LichAmVietNam-v3.6.63-Android.apk",
     "requireApk":  true,
-    "notes":  "v3.6.62: Them thanh chinh do trong suot 0-100% \u0026 3 mau nen cho 4 Widget + an ten Widget ngoai man hinh chinh.",
+    "notes":  "v3.6.63: Them 4 Widget le hoi Noel 2026 \u0026 Tet Dinh Mui 2027 (Noel An Lanh, Dem Nguoc Tet 2027, Lich Ngay Tet Do, Mini Le Hoi 1x1) - tong 8 Widget!",
     "sizeKB":  415.6,
-    "updatedAt":  1797143713497
+    "updatedAt":  1797144532299
 }
