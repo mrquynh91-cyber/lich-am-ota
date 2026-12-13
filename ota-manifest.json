@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.58",
-    "apkVersionCode":  444,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.58",
-    "bundleSha256":  "fba5ad980fcdc3596058257683bd8e7d55387e20054a85bc8161dbe0afb0b3e4",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.58/LichAmVietNam-v3.6.58-Android.apk",
-    "requireApk":  false,
-    "notes":  "v3.6.58: Dong bo chuan so phien ban hien thi v3.6.58, khoi phuc giao dien \u0026 nut Them (+), tang toc Gemini AI ~1.5s.",
-    "sizeKB":  773.1,
-    "updatedAt":  1796859026000
+    "version":  "3.6.59",
+    "apkVersionCode":  445,
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.59",
+    "bundleSha256":  "434e7ef2ed06f3825e48d6bb4e2705cea9ac55c9e1cf8ffd72d3dd8cc9a1d636",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.59/LichAmVietNam-v3.6.59-Android.apk",
+    "requireApk":  true,
+    "notes":  "v3.6.59: Bo 4 Widget man hinh chinh kinh mo (1x1, Ngay+Thoi tiet, Lich thang 7x6, Dem nguoc) + ban Release sach tranh bao nham Bkav.",
+    "sizeKB":  413.6,
+    "updatedAt":  1797138134182
 }
