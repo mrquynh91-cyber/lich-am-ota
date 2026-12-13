@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.60",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f73b4e61c36e722df6423f688f296ce2e69af651/ext-bundle.zip",
-    "notes":  "v3.6.60: Widget Lich Ngay \u0026 Thoi Tiet co ban do Viet Nam (Hoang Sa, Truong Sa) + cham GPS phat sang theo vi tri thuc te \u0026 3 cot du bao Chieu/Toi/Dem.",
-    "sizeKB":  758.7,
-    "updatedAt":  1797139610012,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@68f2eaa86f3eb8feddff51dadbf25526115f45d9/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "f73b4e61c36e722df6423f688f296ce2e69af651"
+    "version":  "3.6.61",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@1c4c396b0b83c695f192ae321873a6a157d3c9ce/ext-bundle.zip",
+    "notes":  "v3.6.61: Toi uu bo cuc gon gang muc Thoi diem nhac truoc, Gio bao le \u0026 Khung gio phat loa doc to tren Mobile va PC.",
+    "sizeKB":  758.8,
+    "updatedAt":  1797143042915,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b4daa1f7cd718d1d309462b7e6c7065a21d3d1da/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "1c4c396b0b83c695f192ae321873a6a157d3c9ce"
 }
