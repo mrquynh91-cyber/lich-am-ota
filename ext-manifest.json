@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.61",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@1c4c396b0b83c695f192ae321873a6a157d3c9ce/ext-bundle.zip",
-    "notes":  "v3.6.61: Toi uu bo cuc gon gang muc Thoi diem nhac truoc, Gio bao le \u0026 Khung gio phat loa doc to tren Mobile va PC.",
+    "version":  "3.6.62",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@631cf536a657097ea6eadace47b2b4292c1bf003/ext-bundle.zip",
+    "notes":  "v3.6.62: Them thanh chinh do trong suot 0-100% \u0026 3 mau nen cho 4 Widget + an ten Widget ngoai man hinh chinh.",
     "sizeKB":  758.8,
-    "updatedAt":  1797143042915,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b4daa1f7cd718d1d309462b7e6c7065a21d3d1da/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "1c4c396b0b83c695f192ae321873a6a157d3c9ce"
+    "updatedAt":  1797143724822,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@8f0b373ce9117f0374c580b1de9cfeb767baba93/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "631cf536a657097ea6eadace47b2b4292c1bf003"
 }
