@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.58",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c6892dcfcaf87fc33083d4d86a2c1df73d4e0d23/ext-bundle.zip",
-    "notes":  "v3.6.58: Dong bo chuan so phien ban hien thi v3.6.58, khoi phuc giao dien \u0026 nut Them (+), tang toc Gemini AI ~1.5s.",
-    "sizeKB":  841.7,
-    "updatedAt":  1796859035798,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@f55cd96bf32afc1ec71aed9ddef2da1883462bd8/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "c6892dcfcaf87fc33083d4d86a2c1df73d4e0d23"
+    "version":  "3.6.59",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9942d79120c784f280d35de784f0c0b00fddfea8/ext-bundle.zip",
+    "notes":  "v3.6.59: Bo 4 Widget man hinh chinh kinh mo (1x1, Ngay+Thoi tiet, Lich thang 7x6, Dem nguoc) + ban Release sach tranh bao nham Bkav.",
+    "sizeKB":  758.7,
+    "updatedAt":  1797138147845,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@c85653c3c1e675ee8177232fde0df0be973c1c7e/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "9942d79120c784f280d35de784f0c0b00fddfea8"
 }
