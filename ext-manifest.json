@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.68",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@3eeef61ddb332afebfaa3cdfa94ae33586ed0a50/ext-bundle.zip",
-    "notes":  "v3.6.68: Them Widget Lich Ngay \u0026 Ban do Chuan (4x3 co dinh ty le), thay linh vat De Vang 24K phong thuy Dinh Mui 2027 quay mat sang phai, va lap day man hinh 4x6 bang Lich Thang day du khong con khoang trong.",
+    "version":  "3.6.69",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@e86eda980df451cd6d305de62608a2d459e644eb/ext-bundle.zip",
+    "notes":  "v3.6.69: Sua loi cat thanh thoi tiet khi thu nho Widget ve 4x3 (nang nguong chieu cao co gian an toan theo co chu).",
     "sizeKB":  751.3,
-    "updatedAt":  1797151158852,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9437a7c3291325353a74f6d9e6bcee6cbd1fbd6d/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "3eeef61ddb332afebfaa3cdfa94ae33586ed0a50"
+    "updatedAt":  1797156874496,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d23e0f7a079bab6f7d5aefff910f67999fd42d56/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "e86eda980df451cd6d305de62608a2d459e644eb"
 }
