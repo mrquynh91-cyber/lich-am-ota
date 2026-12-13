@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.69",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@e86eda980df451cd6d305de62608a2d459e644eb/ext-bundle.zip",
-    "notes":  "v3.6.69: Sua loi cat thanh thoi tiet khi thu nho Widget ve 4x3 (nang nguong chieu cao co gian an toan theo co chu).",
+    "version":  "3.6.70",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@3f35ba14e4fe2f289284460b742b009362cbedb3/ext-bundle.zip",
+    "notes":  "v3.6.70: Can chinh chuan 4 muc co gian Widget (4x3, 4x4, 4x5, 4x6) theo luoi ColorOS/Android, neo thanh thoi tiet sat day khong bao gio ho duoi hay cat chu.",
     "sizeKB":  751.3,
-    "updatedAt":  1797156874496,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@d23e0f7a079bab6f7d5aefff910f67999fd42d56/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "e86eda980df451cd6d305de62608a2d459e644eb"
+    "updatedAt":  1797157489622,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@3667d9b589d913fbd70f97defca5c7df1f15fe9b/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "3f35ba14e4fe2f289284460b742b009362cbedb3"
 }
