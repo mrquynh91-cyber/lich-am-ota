@@ -1,9 +1,9 @@
 {
-    "version":  "3.6.64",
-    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@7d5df3d379e174e485db8cdedc7e35704ea69728/ext-bundle.zip",
-    "notes":  "v3.6.64: Them tuy chinh 5 kieu Font chu (Hien dai, Co dien, Thu phap, Gon gang, So dien tu) \u0026 thanh keo Co chu 80%-130% ap dung tuc thi cho ca 8 Widget!",
+    "version":  "3.6.65",
+    "bundleUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@64c801716065ef2d05b8e531c3c933b17c4af3b2/ext-bundle.zip",
+    "notes":  "v3.6.65: Them Widget thu 9 - Lich Ngay \u0026 Ban do GPS kem logo linh vat De Vang Dinh Mui 2027 dang chim (watermark) o giua!",
     "sizeKB":  758.8,
-    "updatedAt":  1797145180503,
-    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@b06d65745f1ac9bc9a4794b08553df2b8632d094/CaiDat-CapNhat-LichAmVN.bat",
-    "commitSha":  "7d5df3d379e174e485db8cdedc7e35704ea69728"
+    "updatedAt":  1797145898392,
+    "installerUrl":  "https://cdn.jsdelivr.net/gh/mrquynh91-cyber/lich-am-ota@9752a6b178aea02ed2f8eafc7502e59491c2a838/CaiDat-CapNhat-LichAmVN.bat",
+    "commitSha":  "64c801716065ef2d05b8e531c3c933b17c4af3b2"
 }
