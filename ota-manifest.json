@@ -1,11 +1,11 @@
 {
-    "version":  "3.6.71",
-    "apkVersionCode":  455,
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.71",
-    "bundleSha256":  "7b6e76d05c0462dc3f385c6cf5992a61e02ae64f265bdb578b7ba83c16fad9ca",
+    "bundleSha256":  "f58335dc548ea3f48e8695fc3e4c3cdfcf94c462889c79de558f3c2f820a814f",
     "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.70/LichAmVietNam-v3.6.70-Android.apk",
+    "version":  "3.6.72",
+    "notes":  "v3.6.72 (OTA): Them chu ky lap \u0027Moi N ngay\u0027 (VD: moi 20 ngay cat toc 1 lan trong 1 nam), tu dong nhan dien bang Gemini AI, hien thi phan hoi AI gon dep, giu nguyen 100% tinh nang ca nhan (Telegram/Zalo/Thu Chi/Don thuoc/Cloudflare D1).",
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.72",
     "requireApk":  false,
-    "notes":  "v3.6.71 (OTA): Ho tro gioi han so ngay lap nhac nho (VD: 14 ngay lien tiep tu dung dung han), giu nguyen 100% tinh nang ban 3.6.70.",
-    "sizeKB":  428,
-    "updatedAt":  1797782148538
+    "updatedAt":  1798108888117,
+    "apkVersionCode":  455,
+    "sizeKB":  429.2
 }
