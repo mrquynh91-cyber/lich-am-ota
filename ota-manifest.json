@@ -1,11 +1,11 @@
 {
-    "bundleSha256":  "f58335dc548ea3f48e8695fc3e4c3cdfcf94c462889c79de558f3c2f820a814f",
-    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.70/LichAmVietNam-v3.6.70-Android.apk",
-    "version":  "3.6.72",
-    "notes":  "v3.6.72 (OTA): Them chu ky lap \u0027Moi N ngay\u0027 (VD: moi 20 ngay cat toc 1 lan trong 1 nam), tu dong nhan dien bang Gemini AI, hien thi phan hoi AI gon dep, giu nguyen 100% tinh nang ca nhan (Telegram/Zalo/Thu Chi/Don thuoc/Cloudflare D1).",
-    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.72",
-    "requireApk":  false,
-    "updatedAt":  1798108888117,
+    "version":  "3.6.73",
     "apkVersionCode":  455,
-    "sizeKB":  429.2
+    "bundleUrl":  "https://raw.githubusercontent.com/mrquynh91-cyber/lich-am-ota/main/ota-bundle.zip?v=3.6.73",
+    "bundleSha256":  "bde1e8f8fd1ac36f5baa3bebcb63881a3c921db8bbbcc315feb4f540162bfc0c",
+    "apkUrl":  "https://github.com/mrquynh91-cyber/lich-am-ota/releases/download/v3.6.70/LichAmVietNam-v3.6.70-Android.apk",
+    "requireApk":  false,
+    "notes":  "v3.6.73 (OTA): Thu gọn danh sách nhắc nhở theo ngày trong tab Lịch thành dạng list gọn dễ nhìn (chạm để mở chi tiết \u0026 nút thao tác, có nút Mở hết / Thu gọn khi có nhiều nhắc nhở). Giữ nguyên 100% tính năng cá nhân.",
+    "sizeKB":  431.3,
+    "updatedAt":  1798167897672
 }
